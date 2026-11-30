@@ -5,7 +5,7 @@ services:
       APP_PORT: 1325
 
   app:
-    image: ghcr.io/aivm23/valorgrid:v3.36.4@sha256:0000000000000000000000000000000000000000000000000000000000000000
+    image: ghcr.io/aivm23/valorgrid:v3.36.4@sha256:c0fa8af8f3704d8792646989c9467ad743538006be33e5570b3601151bb33add
     restart: on-failure
     environment:
       HOST: 0.0.0.0
