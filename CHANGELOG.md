@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.36.4
+
+- fix: upgrade desktop Electron 43.1.1 to 45.5.0 to mitigate CVE-2026-115570 (compromised eMudhra intermediate certificates, CVSS 7.4). The desktop app calls Yahoo Finance, Alpha Vantage and the GitHub releases API over HTTPS; on unpatched builds a network attacker holding an affected certificate could impersonate those servers. The supported 43 line is patched since 43.8.1, but the runtime moves to the current 45 line (Chromium 156, Node 24.22.3) which ships the certificate block. No evidence of exploitation.
+- chore: npm audit fix clears all high advisories in the development toolchain (undici, tar, js-yaml, fast-uri, brace-expansion, @xmldom/xmldom, eslint chain). The remaining moderate minimatch-chain findings are build-time only and would require a breaking electron-builder downgrade; runtime dependencies are unaffected.
+
 ## 3.36.3
 
 - fix: retention pruning never deletes the just-created backup when filesystem mtimes tie (Windows coarse granularity).

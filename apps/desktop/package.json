@@ -4,7 +4,7 @@
   "license": "MPL-2.0",
   "main": "main.js",
   "devDependencies": {
-    "electron": "^43.1.1",
+    "electron": "^45.5.0",
     "electron-builder": "^26.8.1"
   }
 }
